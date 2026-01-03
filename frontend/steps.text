@@ -1,0 +1,4 @@
+create abstract class in domain/repo
+implement in data/repo by extending 
+
+inside data/source -> create a abstract class extend it and implement the actual method of http request 
